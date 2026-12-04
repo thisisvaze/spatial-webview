@@ -1,5 +1,3 @@
-![Illustration of a VR headset facing a floating article about the moon](Documentation~/spatial-webview.jpg)
-
 # Spatial WebView
 
 A free, [MIT-licensed](LICENSE.md) web panel for Unity XR. I use it in CuriosityXR to show diagrams and play videos beside 3D models. It uses Android's built-in WebView, so there's no browser engine to bundle with your app.
