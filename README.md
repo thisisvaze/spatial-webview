@@ -4,7 +4,7 @@
 
 <sub>Scene mockup with “[Rings of Saturn](https://en.wikipedia.org/wiki/Rings_of_Saturn)” by Wikipedia contributors ([CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)).</sub>
 
-A free, [MIT-licensed](LICENSE.md) web panel for Unity XR. I use it in CuriosityXR to show diagrams and play videos beside 3D models. It uses Android's built-in WebView, so there's no browser engine to bundle with your app.
+A free, [MIT-licensed](LICENSE.md) web panel for Unity XR. It uses Android's built-in WebView, so there's no browser engine to bundle with your app.
 
 Point at the handle below the page to bring up the controls. If you're reading an article, switch on Reader mode to hide the navigation and sidebars.
 
